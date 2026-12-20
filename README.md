@@ -1,11 +1,9 @@
 <div align="center">
   <a href="https://buildsrivatsa.qzz.io/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img alt="Srivatsa Gorti — Data Science, Decision Intelligence, Digital Twins" src="./assets/hero-dark.svg" width="100%" />
-    </picture>
+    <img alt="Srivatsa Gorti — Connecting Business Logic with Intelligent Technology · Operations · Analytics · AI · Automation" src="./assets/hero-poster.png" width="100%" />
   </a>
+  <h1>Srivatsa Gorti</h1>
+  <p><strong>Data Science · Decision Intelligence · Digital Twins</strong></p>
 </div>
 
 <br />
