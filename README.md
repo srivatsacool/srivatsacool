@@ -13,7 +13,7 @@
 <div align="center">
   <a href="https://buildsrivatsa.qzz.io/"><img src="https://img.shields.io/badge/Portfolio-buildsrivatsa.qzz.io-0F172A?style=for-the-badge&logo=cloudflare&logoColor=22D3EE&labelColor=0B1221" alt="Portfolio" /></a>
   &nbsp;
-  <a href="https://linkedin.com/in/srivatsagorti"><img src="https://img.shields.io/badge/LinkedIn-srivatsagorti-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=0B1221" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/srivatsagorti"><img src="https://img.shields.io/badge/LinkedIn-srivatsagorti-0F172A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTQuOTggMy41QTIuNSAyLjUgMCAxIDAgNSA4LjVhMi41IDIuNSAwIDAgMC0uMDItNXpNMyA5aDR2MTJIM1Y5em03IDBoMy44djEuN2guMDVjLjUzLTEgMS44My0yLjA1IDMuNzctMi4wNSA0LjAzIDAgNC43OCAyLjY1IDQuNzggNi4xVjIxaC00di01LjVjMC0xLjMxLS4wMi0zLTEuODMtMy0xLjgzIDAtMi4xMSAxLjQzLTIuMTEgMi45VjIxaC00Vjl6Ii8%2BPC9zdmc%2B&labelColor=0B1221" alt="LinkedIn" /></a>
   &nbsp;
   <a href="mailto:srivatsagorti@gmail.com"><img src="https://img.shields.io/badge/Email-srivatsagorti%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=22D3EE&labelColor=0B1221" alt="Email" /></a>
   &nbsp;
@@ -43,8 +43,8 @@ I work at the intersection of **data science, supply chain analytics, applied AI
       <p><strong>Verified Highlights:</strong> Closed-set quote scoring with deterministic replay, Vitest simulation &amp; contract test suites, and automated GitHub Actions CI/CD to Cloudflare Workers.</p>
       <p><code>TypeScript</code> · <code>React 19</code> · <code>Three.js / R3F</code> · <code>Cloudflare Workers</code> · <code>FastAPI</code></p>
       <p>
-        <a href="https://github.com/srivatsacool/forge"><strong>Repository ↗</strong></a> &nbsp;·&nbsp;
-        <a href="https://forge.buildsrivatsa.qzz.io"><strong>Live Demo ↗</strong></a>
+        <a href="https://github.com/srivatsacool/forge"><strong>Repository&nbsp;↗</strong></a> &nbsp;·&nbsp;
+        <a href="https://forge.buildsrivatsa.qzz.io"><strong>Live Demo&nbsp;↗</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -58,8 +58,7 @@ I work at the intersection of **data science, supply chain analytics, applied AI
       <p><strong>Verified Highlights:</strong> 3 unified tabs (3D Journey, Map View, Process/ERP) sharing one data model, 3rd-person avatar walkthrough, and full Cloudflare deployment.</p>
       <p><code>TypeScript</code> · <code>Astro</code> · <code>React</code> · <code>Three.js / R3F</code> · <code>Tailwind CSS</code> · <code>Cloudflare Workers</code></p>
       <p>
-        <a href="https://github.com/srivatsacool/m2labo-ichigo-3d-supply-chain_v2"><strong>Repository ↗</strong></a> &nbsp;·&nbsp;
-        <a href="https://m2labo.buildsrivatsa.qzz.io"><strong>Live Demo ↗</strong></a>
+        <a href="https://github.com/srivatsacool/m2labo-ichigo-3d-supply-chain_v2"><strong>Repository&nbsp;↗</strong></a>
       </p>
     </td>
   </tr>
@@ -75,8 +74,8 @@ I work at the intersection of **data science, supply chain analytics, applied AI
       <p><strong>Verified Results:</strong> LSTM achieved the lowest MASE on both datasets (1.316 M5, 0.978 Store) and won 25/27 M5 policies, but Moving Average delivered <strong>7.3% lower simulated inventory cost</strong> than LSTM on Store Item Demand (2,084.50 vs. 2,247.46).</p>
       <p><code>Python</code> · <code>Pandas</code> · <code>NumPy</code> · <code>TensorFlow</code> · <code>Streamlit</code> · <code>Plotly</code></p>
       <p>
-        <a href="https://github.com/srivatsacool/ai-inventory-optimization"><strong>Repository ↗</strong></a> &nbsp;·&nbsp;
-        <a href="https://ai-inventory-optimization-buildsrivatsa.streamlit.app"><strong>Interactive Lab ↗</strong></a>
+        <a href="https://github.com/srivatsacool/ai-inventory-optimization"><strong>Repository&nbsp;↗</strong></a> &nbsp;·&nbsp;
+        <a href="https://ai-inventory-optimization-buildsrivatsa.streamlit.app"><strong>Streamlit Lab&nbsp;↗</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -90,8 +89,8 @@ I work at the intersection of **data science, supply chain analytics, applied AI
       <p><strong>Verified Highlights:</strong> Scenario simulation for traffic, events, and nearby competitors, interactive 3D/heatmap demand views, CSV forecast export, and 4 iterative Streamlit deployments (v1–v4).</p>
       <p><code>Python</code> · <code>XGBoost</code> · <code>Scikit-learn</code> · <code>Pandas</code> · <code>Plotly</code> · <code>Streamlit</code></p>
       <p>
-        <a href="https://github.com/srivatsacool/Mumbai-Vendor-Demand-Forecasting"><strong>Repository ↗</strong></a> &nbsp;·&nbsp;
-        <a href="https://mumbai-vendor-demand-forecasting-v4.streamlit.app/"><strong>Live Demo (v4) ↗</strong></a>
+        <a href="https://github.com/srivatsacool/Mumbai-Vendor-Demand-Forecasting"><strong>Repository&nbsp;↗</strong></a> &nbsp;·&nbsp;
+        <a href="https://mumbai-vendor-demand-forecasting-v4.streamlit.app/"><strong>Live Demo&nbsp;↗</strong></a>
       </p>
     </td>
   </tr>
@@ -107,7 +106,7 @@ I work at the intersection of **data science, supply chain analytics, applied AI
       <p><strong>Verified Results:</strong> <strong>82.4% accuracy</strong> and <strong>0.777 Macro F1</strong> on stratified 80/20 test evaluation (n=6,461 labeled reviews), 6 distinct latent workforce themes, and 38.4% of 1-star reviews exhibiting net-positive text polarity.</p>
       <p><code>Python</code> · <code>Scikit-learn</code> · <code>NLTK / VADER</code> · <code>LDA</code> · <code>React 19</code> · <code>Tailwind CSS</code></p>
       <p>
-        <a href="https://github.com/srivatsacool/Workforce-Voice---Text-Analytics"><strong>Repository ↗</strong></a>
+        <a href="https://github.com/srivatsacool/Workforce-Voice---Text-Analytics"><strong>Repository&nbsp;↗</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -121,7 +120,7 @@ I work at the intersection of **data science, supply chain analytics, applied AI
       <p><strong>Verified Highlights:</strong> Declarative YAML domain configs (Manufacturing, Supply Chain, AI, Finance), inline source attribution for every synthesized development, and scheduled cron worker architecture.</p>
       <p><code>Python</code> · <code>SQL (D1)</code> · <code>NLP / TF-IDF</code> · <code>Astro</code> · <code>React</code> · <code>Cloudflare Workers</code></p>
       <p>
-        <a href="https://github.com/srivatsacool/SignalBrief"><strong>Repository ↗</strong></a>
+        <a href="https://github.com/srivatsacool/SignalBrief"><strong>Repository&nbsp;↗</strong></a>
       </p>
     </td>
   </tr>
@@ -155,7 +154,7 @@ I work at the intersection of **data science, supply chain analytics, applied AI
 | :--- | :--- |
 | **Languages** | ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8) ![SQL](https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=sqlite&logoColor=38BDF8) ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6) |
 | **Data Science &amp; AI** | ![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=E2E8F0) ![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=38BDF8) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![TensorFlow](https://img.shields.io/badge/TensorFlow-0F172A?style=flat-square&logo=tensorflow&logoColor=FF6F00) ![XGBoost](https://img.shields.io/badge/XGBoost-0F172A?style=flat-square&logo=python&logoColor=22D3EE) ![Plotly](https://img.shields.io/badge/Plotly-0F172A?style=flat-square&logo=plotly&logoColor=38BDF8) |
-| **Business Intelligence** | ![Power BI](https://img.shields.io/badge/Power%20BI-0F172A?style=flat-square&logo=powerbi&logoColor=F2C811) ![Tableau](https://img.shields.io/badge/Tableau-0F172A?style=flat-square&logo=tableau&logoColor=38BDF8) ![Excel](https://img.shields.io/badge/Excel-0F172A?style=flat-square&logo=microsoftexcel&logoColor=34D399) |
+| **Business Intelligence** | ![Power BI](https://img.shields.io/badge/Power%20BI-0F172A?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0YyQzgxMSI%2BPHJlY3QgeD0iMyIgeT0iMTMiIHdpZHRoPSI0IiBoZWlnaHQ9IjgiIHJ4PSIxIi8%2BPHJlY3QgeD0iMTAiIHk9IjgiIHdpZHRoPSI0IiBoZWlnaHQ9IjEzIiByeD0iMSIvPjxyZWN0IHg9IjE3IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiLz48L3N2Zz4%3D) ![Tableau](https://img.shields.io/badge/Tableau-0F172A?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTExIDJoMnY1aDV2MmgtNXY1aC0yVjlINlY3aDVWMnptLTYgMTFoMS41djNoM3YxLjVoLTN2M0g1di0zSDJWMTZoM3YtM3ptMTIgMWgxLjV2Mi41SDIxVjE4aC0yLjV2Mi41SDE3VjE4aC0yLjV2LTEuNUgxN1YxNHoiLz48L3N2Zz4%3D) ![Excel](https://img.shields.io/badge/Excel-0F172A?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM0RDM5OSI%2BPHBhdGggZD0iTTQgM2gxNmExIDEgMCAwIDEgMSAxdjE2YTEgMSAwIDAgMS0xIDFINGExIDEgMCAwIDEtMS0xVjRhMSAxIDAgMCAxIDEtMXptMy40IDQuNUwxMC42IDEybC0zLjIgNC41aDIuNGwyLjItMy4yIDIuMiAzLjJoMi40TDEzLjQgMTJsMy4yLTQuNWgtMi40TDEyIDEwLjcgOS44IDcuNUg3LjR6Ii8%2BPC9zdmc%2B) |
 | **Frontend &amp; 3D** | ![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB) ![Three.js](https://img.shields.io/badge/Three.js-0F172A?style=flat-square&logo=threedotjs&logoColor=F8FAFC) ![React Three Fiber](https://img.shields.io/badge/React%20Three%20Fiber-0F172A?style=flat-square&logo=react&logoColor=22D3EE) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) |
 | **Backend &amp; Infrastructure** | ![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=34D399) ![Streamlit](https://img.shields.io/badge/Streamlit-0F172A?style=flat-square&logo=streamlit&logoColor=FF4B4B) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-0F172A?style=flat-square&logo=cloudflareworkers&logoColor=F38020) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0F172A?style=flat-square&logo=githubactions&logoColor=38BDF8) |
 
