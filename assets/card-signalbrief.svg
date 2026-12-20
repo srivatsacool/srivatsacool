@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="SignalBrief — Automated Text Analytics and Intelligence Briefing Architecture">
+  <defs>
+    <clipPath id="sbClip"><rect x="1" y="1" width="1198" height="673" rx="14"/></clipPath>
+    <linearGradient id="sbBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1222"/>
+      <stop offset="100%" stop-color="#0E172A"/>
+    </linearGradient>
+    <radialGradient id="sbGlow" cx="68%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sbLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#sbClip)">
+    <rect width="1200" height="675" fill="url(#sbBg)"/>
+    <rect width="1200" height="675" fill="url(#sbGlow)"/>
+    <!-- Subtle technical grid -->
+    <g stroke="#334155" stroke-opacity="0.16" stroke-width="0.8">
+      <line x1="60" y1="0" x2="60" y2="675"/><line x1="120" y1="0" x2="120" y2="675"/><line x1="180" y1="0" x2="180" y2="675"/><line x1="240" y1="0" x2="240" y2="675"/><line x1="300" y1="0" x2="300" y2="675"/><line x1="360" y1="0" x2="360" y2="675"/><line x1="420" y1="0" x2="420" y2="675"/><line x1="480" y1="0" x2="480" y2="675"/><line x1="540" y1="0" x2="540" y2="675"/><line x1="600" y1="0" x2="600" y2="675"/><line x1="660" y1="0" x2="660" y2="675"/><line x1="720" y1="0" x2="720" y2="675"/><line x1="780" y1="0" x2="780" y2="675"/><line x1="840" y1="0" x2="840" y2="675"/><line x1="900" y1="0" x2="900" y2="675"/><line x1="960" y1="0" x2="960" y2="675"/><line x1="1020" y1="0" x2="1020" y2="675"/><line x1="1080" y1="0" x2="1080" y2="675"/><line x1="1140" y1="0" x2="1140" y2="675"/>
+      <line x1="0" y1="60" x2="1200" y2="60"/><line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="180" x2="1200" y2="180"/><line x1="0" y1="240" x2="1200" y2="240"/><line x1="0" y1="300" x2="1200" y2="300"/><line x1="0" y1="360" x2="1200" y2="360"/><line x1="0" y1="420" x2="1200" y2="420"/><line x1="0" y1="480" x2="1200" y2="480"/><line x1="0" y1="540" x2="1200" y2="540"/><line x1="0" y1="600" x2="1200" y2="600"/><line x1="0" y1="660" x2="1200" y2="660"/>
+    </g>
+
+    <!-- Header bar -->
+    <rect x="44" y="36" width="1112" height="54" rx="10" fill="#0F172A" fill-opacity="0.88" stroke="#1E3A5F" stroke-width="1"/>
+    <circle cx="70" cy="63" r="5" fill="#22D3EE"/>
+    <text x="86" y="68" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0.4">SignalBrief</text>
+    <text x="200" y="68" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">// AUTOMATED INTELLIGENCE PIPELINE</text>
+    <rect x="938" y="49" width="200" height="28" rx="6" fill="#0B1324" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="1038" y="67" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">PYTHON · WORKERS · D1 · R2</text>
+
+    <!-- LEFT COLUMN: 4-Stage Pipeline Flow -->
+    <!-- Stage 1 -->
+    <g transform="translate(52, 126)">
+      <rect width="410" height="96" rx="12" fill="#0F172A" fill-opacity="0.94" stroke="#1E3A5F" stroke-width="1.2"/>
+      <rect x="0" y="18" width="4" height="60" rx="2" fill="#3B82F6"/>
+      <text x="22" y="33" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">01 · INGESTION &amp; DEDUPLICATION</text>
+      <text x="22" y="59" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600">Verified Public Sources</text>
+      <text x="22" y="81" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">RSS feeds, agency bulletins, industry press (YAML config)</text>
+    </g>
+    <!-- Arrow 1->2 -->
+    <line x1="257" y1="222" x2="257" y2="252" stroke="#38BDF8" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="252,248 262,248 257,256" fill="#38BDF8"/>
+
+    <!-- Stage 2 -->
+    <g transform="translate(52, 258)">
+      <rect width="410" height="104" rx="12" fill="#0F172A" fill-opacity="0.94" stroke="#2563EB" stroke-width="1.3"/>
+      <rect x="0" y="18" width="4" height="68" rx="2" fill="#22D3EE"/>
+      <text x="22" y="33" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">02 · NLP &amp; TOPIC INTELLIGENCE</text>
+      <text x="22" y="59" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600">Entity Extraction, Clustering &amp; Ranking</text>
+      <text x="22" y="83" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">TF-IDF, NER, sentiment, novelty scoring across 11 notebooks</text>
+    </g>
+    <!-- Arrow 2->3 -->
+    <line x1="257" y1="362" x2="257" y2="392" stroke="#38BDF8" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="252,388 262,388 257,396" fill="#38BDF8"/>
+
+    <!-- Stage 3 -->
+    <g transform="translate(52, 398)">
+      <rect width="410" height="96" rx="12" fill="#0F172A" fill-opacity="0.94" stroke="#1E3A5F" stroke-width="1.2"/>
+      <rect x="0" y="18" width="4" height="60" rx="2" fill="#F59E0B"/>
+      <text x="22" y="33" fill="#F59E0B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">03 · ZERO-COST EDGE BACKEND</text>
+      <text x="22" y="59" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600">Cloudflare Workers · D1 SQL · R2</text>
+      <text x="22" y="81" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Cron scheduling (02:00 UTC), relational metadata &amp; archive</text>
+    </g>
+    <!-- Arrow 3->4 -->
+    <line x1="257" y1="494" x2="257" y2="524" stroke="#38BDF8" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="252,520 262,520 257,528" fill="#38BDF8"/>
+
+    <!-- Stage 4 -->
+    <g transform="translate(52, 530)">
+      <rect width="410" height="96" rx="12" fill="#0F172A" fill-opacity="0.94" stroke="#1E3A5F" stroke-width="1.2"/>
+      <rect x="0" y="18" width="4" height="60" rx="2" fill="#34D399"/>
+      <text x="22" y="33" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">04 · TRACEABLE DELIVERY</text>
+      <text x="22" y="59" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600">HTML Daily Brief &amp; Astro Dashboard</text>
+      <text x="22" y="81" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Every insight linked directly to its original public source</text>
+    </g>
+
+    <!-- Connector from Pipeline to Right Brief Preview -->
+    <line x1="462" y1="310" x2="536" y2="310" stroke="#22D3EE" stroke-width="2.5" stroke-dasharray="6 4"/>
+    <polygon points="534,304 546,310 534,316" fill="#22D3EE"/>
+
+    <!-- RIGHT COLUMN: Daily Intelligence Brief UI Preview -->
+    <g transform="translate(550, 126)">
+      <rect width="600" height="500" rx="14" fill="#0A1120" stroke="#2563EB" stroke-opacity="0.65" stroke-width="1.3"/>
+      <!-- Top window chrome -->
+      <rect width="600" height="42" rx="14" fill="#111C33"/>
+      <rect y="28" width="600" height="14" fill="#111C33"/>
+      <circle cx="22" cy="21" r="5" fill="#475569"/>
+      <circle cx="38" cy="21" r="5" fill="#475569"/>
+      <circle cx="54" cy="21" r="5" fill="#475569"/>
+      <text x="82" y="25" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">DAILY BRIEF · DOMAIN: MANUFACTURING</text>
+      <rect x="492" y="10" width="90" height="22" rx="11" fill="#082F49" stroke="#22D3EE" stroke-width="0.9"/>
+      <text x="537" y="25" text-anchor="middle" fill="#67E8F9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">TRACEABLE</text>
+
+      <!-- Headline -->
+      <text x="28" y="80" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Executive Signal Digest</text>
+      <text x="28" y="104" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Know what changed. Understand why it matters. See what to watch next.</text>
+
+      <!-- Signal Row 1 -->
+      <rect x="28" y="128" width="544" height="92" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <rect x="42" y="142" width="114" height="20" rx="4" fill="#172554"/>
+      <text x="50" y="156" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">SUPPLY CLUSTER</text>
+      <text x="556" y="156" text-anchor="end" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">NOVELTY · HIGH</text>
+      <text x="42" y="182" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">Industrial capacity &amp; logistics shifts synthesized from RSS</text>
+      <text x="42" y="204" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Entities: NER extracted · Inline source citations verified</text>
+
+      <!-- Signal Row 2 -->
+      <rect x="28" y="234" width="544" height="92" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <rect x="42" y="248" width="128" height="20" rx="4" fill="#083344"/>
+      <text x="50" y="262" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">POLICY &amp; TRADE</text>
+      <text x="556" y="262" text-anchor="end" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">RANKED · CITED</text>
+      <text x="42" y="288" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">Regulatory bulletins deduplicated and grouped by theme</text>
+      <text x="42" y="310" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Configurable domains: Manufacturing · Supply Chain · AI · Finance</text>
+
+      <!-- Bottom Telemetry Bar Chart -->
+      <rect x="28" y="344" width="544" height="130" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="44" y="368" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">TOPIC VELOCITY &amp; RELEVANCE DISTRIBUTION</text>
+      <rect x="44" y="428" width="20" height="28" rx="3" fill="#3B82F6"/><rect x="76" y="414" width="20" height="42" rx="3" fill="#1E3A5F"/><rect x="108" y="422" width="20" height="34" rx="3" fill="#3B82F6"/><rect x="140" y="404" width="20" height="52" rx="3" fill="#1E3A5F"/><rect x="172" y="384" width="20" height="72" rx="3" fill="#22D3EE"/><rect x="204" y="410" width="20" height="46" rx="3" fill="#1E3A5F"/><rect x="236" y="418" width="20" height="38" rx="3" fill="#3B82F6"/><rect x="268" y="400" width="20" height="56" rx="3" fill="#1E3A5F"/><rect x="300" y="408" width="20" height="48" rx="3" fill="#3B82F6"/><rect x="332" y="380" width="20" height="76" rx="3" fill="#22D3EE"/><rect x="364" y="402" width="20" height="54" rx="3" fill="#3B82F6"/><rect x="396" y="414" width="20" height="42" rx="3" fill="#1E3A5F"/><rect x="428" y="396" width="20" height="60" rx="3" fill="#3B82F6"/><rect x="460" y="386" width="20" height="70" rx="3" fill="#22D3EE"/><rect x="492" y="406" width="20" height="50" rx="3" fill="#3B82F6"/><rect x="524" y="420" width="20" height="36" rx="3" fill="#1E3A5F"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="673" rx="14" fill="none" stroke="#1E3A5F" stroke-width="1.5"/>
+</svg>
